@@ -22,6 +22,9 @@
 - [Affordable armed security guards for Los Angeles properties](https://local-business-guides.github.io/opsinc-security-los-angeles/affordable-armed-security-guards/): Affordable armed security guards can support a defined property plan in Los Angeles. Call OPSInc Security today to discuss your needs and request a free quote
 - [Affordable armed security guards Los Angeles clients can plan](https://local-business-guides.github.io/opsinc-security-los-angeles/affordable-armed-security-guards-los-angeles/): Affordable armed security guards Los Angeles clients can tailor to property needs. Call OPSInc Security today to discuss coverage and request a free quote.
 
+## Newsroom
+- [Los Angeles Property Teams Get New Armed Guard Information from OPSInc Security](https://local-business-guides.github.io/opsinc-security-los-angeles/news/2026-12-19-los-angeles-property-teams-get-new-armed-guard/): OPSInc Security has published new information about armed security guards, with a podcast episode and an audio version on SoundCloud. (2026-12-19)
+
 ## Pages
 - [Armed Security Guards in Los Angeles, California](https://local-business-guides.github.io/opsinc-security-los-angeles/): OPSInc Security helps Los Angeles property managers plan armed and unarmed guard coverage around their property's needs. Call +1818-514-1294.
 - [About OPSInc Security](https://local-business-guides.github.io/opsinc-security-los-angeles/about/): About OPSInc Security, Los Angeles.
@@ -29,4 +32,5 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/opsinc-security-los-angeles/sitemap.xml)
+- [News RSS feed](https://local-business-guides.github.io/opsinc-security-los-angeles/news/rss.xml)
 - [Main resource site](https://opsinc-security-los-angeles.localbusinesses1.chatgpt.site/?utm_source=chatgpt.com)
